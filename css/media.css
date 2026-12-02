@@ -1,0 +1,20 @@
+@media (max-width: 575.98px) {
+    .service-card { height: 220px; }
+}
+
+@media (max-width: 575.98px) {
+    .service-card { height: 220px; }
+}
+
+@media (max-width: 575.98px) {
+    .info-card,
+    .form-card,
+    .community-card {
+        padding: 20px;
+    }
+}
+
+
+@media (max-width: 575.98px) {
+    .team-card { height: 380px; }
+}
